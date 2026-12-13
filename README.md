@@ -6,7 +6,7 @@ Aplicativo Android desenvolvido para atividade da disciplina de Programação pa
 
 O AcessUnir é um aplicativo que utiliza o Google Maps para apresentar informações de acessibilidade nos espaços da UNIR. O aplicativo permite visualizar e cadastrar pontos de interesse, como rampas e elevadores, além de identificar obstáculos e facilitar a localização de locais acessíveis no campus.
 
-[Assistir à demonstração](COLE_AQUI_O_LINK_DO_YOUTUBE)
+[Vídeo demonstração](COLE_AQUI_O_LINK_DO_YOUTUBE)
 
 ## Funcionalidades
 
