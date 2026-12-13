@@ -1,6 +1,6 @@
 # Atividade 6 - AcessUnir
 
-Aplicativo Android desenvolvido em Java para mapeamento de acessibilidade na Universidade Federal de Rondônia (UNIR).
+Aplicativo Android desenvolvido para atividade da disciplina de Programação para Dispositivos Móveis
 
 ## Sobre o projeto
 
