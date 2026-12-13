@@ -212,9 +212,7 @@ public class MainActivity extends AppCompatActivity
 
                         Toast.makeText(MainActivity.this, "Ponto cadastrado com sucesso!", Toast.LENGTH_SHORT).show();
                     }
-                })
-                .setNegativeButton("Cancelar", null)
-                .show();
+                }).setNegativeButton("Cancelar", null).show();
     }
     private void atualizarMarcadores() {
         if (mMap == null) {
@@ -270,16 +268,11 @@ public class MainActivity extends AppCompatActivity
 
     private void atualizarBotao(MaterialButton botao, boolean ativo) {
 
-        int corFundo = ativo
-                ? R.color.verde_principal
-                : R.color.verde_claro;
+        int corFundo = ativo ? R.color.verde_principal : R.color.verde_claro;
 
-        int corTexto = ativo
-                ? R.color.white
-                : R.color.verde_principal;
+        int corTexto = ativo ? R.color.white : R.color.verde_principal;
 
         botao.setBackgroundTintList(ContextCompat.getColorStateList(this, corFundo));
-
         botao.setTextColor(ContextCompat.getColor(this, corTexto));
     }
 
@@ -288,17 +281,9 @@ public class MainActivity extends AppCompatActivity
         String coordenadas = String.format(Locale.getDefault(), "%.6f, %.6f", ponto.latitude, ponto.longitude);
 
         String mensagem =
-                "Categoria: " + ponto.categoria +
-                        "\n\nDescrição: " + ponto.descricao +
-                        "\n\nCoordenadas: " + coordenadas +
-                        "\n\nEndereço: Consultando...";
+                "Categoria: " + ponto.categoria +"\n\nDescrição: " + ponto.descricao + "\n\nCoordenadas: " + coordenadas + "\n\nEndereço: Consultando...";
 
-        AlertDialog dialog = new AlertDialog.Builder(this)
-                .setTitle(ponto.titulo)
-                .setMessage(mensagem)
-                .setPositiveButton("Fechar", null)
-                .create();
-
+        AlertDialog dialog = new AlertDialog.Builder(this).setTitle(ponto.titulo).setMessage(mensagem).setPositiveButton("Fechar", null).create();
         dialog.show();
 
         consultarEndereco(ponto, dialog);
